@@ -1,5 +1,9 @@
 # db_client
 
+> **This package is discontinued and the repository is archived.** Use [dart_odbc](https://pub.dev/packages/dart_odbc) instead.
+>
+> db_client was a fork of dart_odbc. The fixes it carried were contributed back to dart_odbc (incremental `SQLGetData` for large NVARCHAR and VARBINARY values), and dart_odbc now also offers a non-blocking client. In a December 2026 evaluation on Ubuntu 22.04 with Microsoft ODBC Driver 17, an AOT binary built with db_client 0.2.1 crashed with a segmentation fault on its third query, while dart_odbc 6.2.2 passed the same tests. No further releases are planned.
+
 A **production-ready** Dart package for connecting to SQL Server, Oracle, and PostgreSQL via ODBC. Battle-tested for concurrent workloads and long-running servers.
 
 Forked from [dart_odbc](https://pub.dev/packages/dart_odbc), enhanced for production stability.
